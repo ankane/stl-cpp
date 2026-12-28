@@ -8,7 +8,7 @@ jobs:
         os: [ubuntu-24.04, macos-26, windows-2025]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - run: cmake -S . -B build -DCMAKE_CXX_STANDARD=20
       - run: cmake --build build
